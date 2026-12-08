@@ -31,7 +31,7 @@ Total: **5,346** lines of code across **12** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10,928 · **Forks**: 421 · **Open issues**: 321 · **Contributors**: 32
+- **Stars**: 10,929 · **Forks**: 420 · **Open issues**: 321 · **Contributors**: 32
 
 ## Totals (cumulative)
 
@@ -41,27 +41,12 @@ Total: **5,346** lines of code across **12** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-12 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last720d | 2024-12-17 | 0 | 1 | 1 | 0 | 5 | 1 |
-
-## Distribution status
-
-Reported by **49** distros on [repology.org](https://repology.org/project/bpytop). **39** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.0.68` | ✅ latest |
-| Debian 14 | `1.0.68` | ✅ latest |
-| Debian 13 | `1.0.68` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.0.68` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.0.68` | ✅ latest |
-| Arch | `1.0.68` | ✅ latest |
-| Homebrew | `1.0.68` | ✅ latest |
-| Void | `1.0.68` | ✅ latest |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last720d | 2024-12-18 | 0 | 1 | 1 | 0 | 5 | 1 |
 
 ## Improve this data
 
@@ -72,4 +57,4 @@ Install metadata for bpytop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:31:41Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:57:01Z._
