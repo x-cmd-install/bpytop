@@ -1,120 +1,3 @@
-- repo: pardus_21
-  subrepo: main
-  srcname: bpytop
-  binnames:
-    - bpytop
-  visiblename: bpytop
-  version: 1.0.61
-  origversion: 1.0.61-1
-  status: outdated
-  maintainers:
-    - daissi@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: bpytop
-  binnames:
-    - bpytop
-  visiblename: bpytop
-  version: 1.0.68
-  origversion: 1.0.68-2
-  status: newest
-  maintainers:
-    - daissi@debian.org
-  categories:
-    - misc
-- repo: ptxdist
-  srcname: bpytop
-  visiblename: bpytop
-  version: 1.0.26
-  origversion: null
-  status: outdated
-  licenses:
-    - Apache-2.0
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: bpytop
-  binnames:
-    - bpytop
-  visiblename: bpytop
-  version: 1.0.61
-  origversion: 1.0.61-1
-  status: outdated
-  maintainers:
-    - daissi@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: bpytop
-  binnames:
-    - bpytop
-  visiblename: bpytop
-  version: 1.0.68
-  origversion: 1.0.68-2
-  status: newest
-  maintainers:
-    - daissi@debian.org
-  categories:
-    - utils
-- repo: pacstall
-  srcname: bpytop-git
-  binname: bpytop-git
-  visiblename: bpytop-git
-  version: "20342329"
-  origversion: 20342329-1
-  status: rolling
-  summary: Linux/OSX/FreeBSD resource monitor.
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: bpytop
-  binname: bpytop
-  visiblename: bpytop
-  version: 1.0.68
-  origversion: 1.0.68-2
-  status: newest
-  summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes
-  licenses:
-    - Apache
-- repo: mx_21
-  subrepo: main
-  srcname: bpytop
-  binnames:
-    - bpytop
-  visiblename: bpytop
-  version: 1.0.67
-  origversion: 1.0.67-1~mx21+1
-  status: outdated
-  maintainers:
-    - swamprabbit@mxlinux.org
-  categories:
-    - utils
-- repo: mx_21_testing
-  srcname: bpytop
-  binnames:
-    - bpytop
-  visiblename: bpytop
-  version: 1.0.68
-  origversion: 1.0.68-2~mx21+1
-  status: newest
-  maintainers:
-    - swamprabbit@mxlinux.org
-  categories:
-    - utils
-- repo: parrot
-  subrepo: parrot/main
-  srcname: bpytop
-  binnames:
-    - bpytop
-  visiblename: bpytop
-  version: 1.0.68
-  origversion: 1.0.68-2
-  status: newest
-  maintainers:
-    - daissi@debian.org
-  categories:
-    - misc
 - repo: alt_p11
   srcname: bpytop
   binnames:
@@ -447,6 +330,123 @@
   summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes
   licenses:
     - Apache
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: bpytop
+  binname: bpytop
+  visiblename: bpytop
+  version: 1.0.68
+  origversion: 1.0.68-2
+  status: newest
+  summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes
+  licenses:
+    - Apache
+- repo: mx_21
+  subrepo: main
+  srcname: bpytop
+  binnames:
+    - bpytop
+  visiblename: bpytop
+  version: 1.0.67
+  origversion: 1.0.67-1~mx21+1
+  status: outdated
+  maintainers:
+    - swamprabbit@mxlinux.org
+  categories:
+    - utils
+- repo: mx_21_testing
+  srcname: bpytop
+  binnames:
+    - bpytop
+  visiblename: bpytop
+  version: 1.0.68
+  origversion: 1.0.68-2~mx21+1
+  status: newest
+  maintainers:
+    - swamprabbit@mxlinux.org
+  categories:
+    - utils
+- repo: pacstall
+  srcname: bpytop-git
+  binname: bpytop-git
+  visiblename: bpytop-git
+  version: "20342329"
+  origversion: 20342329-1
+  status: rolling
+  summary: Linux/OSX/FreeBSD resource monitor.
+- repo: pardus_21
+  subrepo: main
+  srcname: bpytop
+  binnames:
+    - bpytop
+  visiblename: bpytop
+  version: 1.0.61
+  origversion: 1.0.61-1
+  status: outdated
+  maintainers:
+    - daissi@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: bpytop
+  binnames:
+    - bpytop
+  visiblename: bpytop
+  version: 1.0.68
+  origversion: 1.0.68-2
+  status: newest
+  maintainers:
+    - daissi@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: bpytop
+  binnames:
+    - bpytop
+  visiblename: bpytop
+  version: 1.0.68
+  origversion: 1.0.68-2
+  status: newest
+  maintainers:
+    - daissi@debian.org
+  categories:
+    - misc
+- repo: ptxdist
+  srcname: bpytop
+  visiblename: bpytop
+  version: 1.0.26
+  origversion: null
+  status: outdated
+  licenses:
+    - Apache-2.0
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: bpytop
+  binnames:
+    - bpytop
+  visiblename: bpytop
+  version: 1.0.61
+  origversion: 1.0.61-1
+  status: outdated
+  maintainers:
+    - daissi@debian.org
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: bpytop
+  binnames:
+    - bpytop
+  visiblename: bpytop
+  version: 1.0.68
+  origversion: 1.0.68-2
+  status: newest
+  maintainers:
+    - daissi@debian.org
+  categories:
+    - utils
 - repo: pypi
   srcname: bpytop
   binname: bpytop
@@ -587,6 +587,18 @@
     - daissi@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: bpytop-git
+  binname: bpytop-git
+  visiblename: bpytop-git
+  version: 1.0.42.r0.gadee413
+  origversion: 1.0.42.r0.gadee413-1
+  status: rolling
+  summary: Resource monitor that shows usage and stats for processor, memory, disks, network and processes
+  maintainers:
+    - lennyscheidegger@aur
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: bpytop
